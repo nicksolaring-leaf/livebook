@@ -4620,6 +4620,31 @@
   "title": "数学 八年级上册",
   "base": "/books/shuxue-8s/",
   "lessons": {
+   "triconcept": {
+    "title": "三角形的概念",
+    "fig": "图13.1-1",
+    "sec": "三角形的概念"
+   },
+   "tribars": {
+    "title": "三角形的边",
+    "fig": "图13.2-1",
+    "sec": "与三角形有关的线段"
+   },
+   "triseg": {
+    "title": "中线、角平分线和高",
+    "fig": "图13.2-5",
+    "sec": "与三角形有关的线段"
+   },
+   "tripaper": {
+    "title": "三角形的内角与外角",
+    "fig": "图13.3-2",
+    "sec": "三角形的内角与外角"
+   },
+   "triplate": {
+    "title": "匀质薄板的重心",
+    "fig": "问题",
+    "sec": "综合与实践 确定匀质薄板的重心位置"
+   },
    "riverhorse": {
     "title": "牧民饮马",
     "fig": "图2",
@@ -4627,6 +4652,61 @@
    }
   },
   "spots": [
+   {
+    "lesson": "triconcept",
+    "page": 8,
+    "bbox": [
+     70,
+     180,
+     250,
+     340
+    ],
+    "label": "图13.1-1 · 翻开活页"
+   },
+   {
+    "lesson": "tribars",
+    "page": 11,
+    "bbox": [
+     80,
+     160,
+     260,
+     320
+    ],
+    "label": "图13.2-1 · 翻开活页"
+   },
+   {
+    "lesson": "triseg",
+    "page": 13,
+    "bbox": [
+     70,
+     200,
+     280,
+     380
+    ],
+    "label": "图13.2-5 · 翻开活页"
+   },
+   {
+    "lesson": "tripaper",
+    "page": 17,
+    "bbox": [
+     60,
+     180,
+     270,
+     360
+    ],
+    "label": "图13.3-2 · 翻开活页"
+   },
+   {
+    "lesson": "triplate",
+    "page": 29,
+    "bbox": [
+     80,
+     220,
+     300,
+     420
+    ],
+    "label": "问题 · 翻开活页"
+   },
    {
     "lesson": "riverhorse",
     "page": 100,
